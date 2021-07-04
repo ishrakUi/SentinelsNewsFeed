@@ -12,6 +12,6 @@
     "nodemon": "^2.0.9"
   },
   "scripts": {
-    "start": "nodemon server.js"
+    "start": "node init && nodemon server.js"
   }
 }
